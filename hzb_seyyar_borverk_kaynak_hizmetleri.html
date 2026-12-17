@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HZB Seyyar Borverk &amp; Kaynak Hizmetleri | 7/24 Yerinde Line Boring</title>
+  <meta name="description" content="HZB Seyyar Borverk & Kaynak Hizmetleri (@hzbborverk). Sakarya ve çevre illerinde (Kocaeli, Düzce, Bolu, Bilecik, Bursa) 7/24 yerinde seyyar borverk, otomatik iç kaynak dolgusu, iş makinesi pim ve burç yuvası yenileme hizmetleri.">
+  <meta name="keywords" content="seyyar borverk, yerinde borverk, line boring, otomatik iç kaynak dolgusu, iş makinesi pim burç yenileme, ekskavatör bom onarımı, Sakarya seyyar borverk, Kocaeli seyyar borverk, Düzce seyyar borverk, Bolu seyyar borverk, Bilecik seyyar borverk, Bursa seyyar borverk, @hzbborverk">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="HZB Seyyar Borverk & Kaynak Hizmetleri | 7/24 Yerinde Çözümler">
+  <meta property="og:description" content="Ağır iş makineleri ve sanayi ekipmanlarında söküm yapmadan yerinde seyyar borverk ve otomatik iç kaynak dolgusu.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+
+  <!-- Google Font: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              800: '#162d4c',
+              900: '#0F223A',
+              950: '#091526',
+            },
+            brand: {
+              orange: '#E86A17',
+              hover: '#f27c2e',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Subtle industrial grid pattern for hero & CTA sections */
+    .industrial-grid {
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+      background-size: 36px 36px;
+    }
+
+    /* Smooth floating animation for WhatsApp button */
+    @keyframes subtlePulse {
+      0%, 100% { transform: scale(1); box-shadow: 0 10px 25px -5px rgba(22, 163, 74, 0.45); }
+      50% { transform: scale(1.05); box-shadow: 0 14px 30px -5px rgba(22, 163, 74, 0.65); }
+    }
+    .wa-pulse {
+      animation: subtlePulse 2.8s infinite ease-in-out;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased selection:bg-orange-600 selection:text-white">
+
+  <!-- Sticky Navigation Bar -->
+  <header class="sticky top-0 z-50 bg-navy-900/95 backdrop-blur-md border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo -->
+        <a href="#ust" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-brand-orange to-orange-700 flex items-center justify-center shadow-lg shadow-orange-900/40 border border-orange-400/30">
+            <!-- Custom SVG Line Boring / Gear Icon -->
+            <svg class="w-6 h-6 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="7" />
+              <circle cx="12" cy="12" r="2.5" />
+              <line x1="2" y1="12" x2="22" y2="12" />
+              <line x1="12" y1="2" x2="12" y2="5" />
+              <line x1="12" y1="19" x2="12" y2="22" />
+            </svg>
+          </div>
+          <div class="flex flex-col leading-tight">
+            <span class="text-white font-extrabold text-lg sm:text-xl tracking-tight group-hover:text-orange-400 transition-colors">
+              HZB <span class="text-brand-hover">Seyyar Borverk</span>
+            </span>
+            <span class="text-slate-400 text-[11px] sm:text-xs font-medium tracking-wider uppercase">
+              &amp; Kaynak Hizmetleri
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-7" aria-label="Ana menü">
+          <a href="#hizmetler" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">Hizmetler</a>
+          <a href="#uygulama-alanlari" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">Uygulama Alanları</a>
+          <a href="#surec" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">Süreç</a>
+          <a href="#iletisim" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">İletişim</a>
+          <a href="tel:+905386507654" class="inline-flex items-center gap-2 bg-brand-orange hover:bg-brand-hover text-white text-sm font-bold px-5 py-2.5 rounded-xl shadow-lg shadow-orange-900/30 transition-all active:scale-95">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            Hemen Ara
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" type="button" class="md:hidden inline-flex items-center justify-center p-2.5 rounded-xl text-slate-300 hover:text-white hover:bg-slate-800 focus:outline-none transition-colors" aria-label="Menüyü aç veya kapat" aria-expanded="false">
+          <svg id="menu-icon-open" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+          <svg id="menu-icon-close" class="w-6 h-6 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobile-menu" class="hidden md:hidden bg-navy-800 border-t border-slate-700/80 px-4 pt-3 pb-5 space-y-2 shadow-xl">
+      <a href="#hizmetler" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-slate-700/60 hover:text-white transition-colors">Hizmetler</a>
+      <a href="#uygulama-alanlari" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-slate-700/60 hover:text-white transition-colors">Uygulama Alanları</a>
+      <a href="#surec" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-slate-700/60 hover:text-white transition-colors">Süreç</a>
+      <a href="#iletisim" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-slate-700/60 hover:text-white transition-colors">İletişim</a>
+      <div class="pt-2">
+        <a href="tel:+905386507654" class="w-full inline-flex items-center justify-center gap-2 bg-brand-orange hover:bg-brand-hover text-white font-bold px-5 py-3.5 rounded-xl shadow-lg transition-all">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          Hemen Ara: +90 538 650 76 54
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="ust">
+    <!-- Hero Section -->
+    <section class="relative bg-navy-900 industrial-grid overflow-hidden">
+      <!-- Ambient Industrial Glows -->
+      <div class="absolute -top-24 -right-24 w-96 h-96 bg-brand-orange/20 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="absolute -bottom-32 -left-24 w-96 h-96 bg-blue-600/10 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28">
+        <div class="grid lg:grid-cols-12 gap-12 items-center">
+          <!-- Hero Left Content -->
+          <div class="lg:col-span-8 text-center lg:text-left">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-800/90 border border-slate-700 text-orange-400 text-xs sm:text-sm font-semibold mb-6">
+              <span class="w-2 h-2 rounded-full bg-brand-hover animate-pulse"></span>
+              Sakarya ve Çevre İlleri • @hzbborverk
+            </div>
+
+            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight leading-[1.12] mb-6">
+              7/24 Yerinde Seyyar Borverk ve
+              <span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-brand-hover">
+                Otomatik İç Kaynak Hizmetleri
+              </span>
+            </h1>
+
+            <p class="text-base sm:text-lg lg:text-xl text-slate-300 leading-relaxed max-w-2xl mx-auto lg:mx-0 mb-8">
+              Sakarya, Kocaeli, Düzce, Bolu, Bilecik, Bursa ve çevresinde ağır iş makinelerinizi ve sanayi ekipmanlarınızı söküp atölyeye taşımaya gerek kalmadan; aşınmış, ovalleşmiş pim ve burç yuvalarını şantiye ve tesisinizde hassas toleranslarla orijinal ölçüsüne getiriyoruz.
+            </p>
+
+            <!-- Primary CTAs -->
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center lg:justify-start gap-4 mb-10">
+              <a href="tel:+905386507654" class="inline-flex items-center justify-center gap-2.5 bg-brand-orange hover:bg-brand-hover text-white font-bold text-base px-7 py-4 rounded-2xl shadow-xl shadow-orange-950/50 transition-all active:scale-95">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                Hemen Ara (+90 538 650 76 54)
+              </a>
+              <a href="https://wa.me/905386507654?text=Merhaba%2C%20seyyar%20borverk%20ve%20i%C3%A7%20kaynak%20hizmeti%20i%C3%A7in%20foto%C4%9Fraf%20ve%20konum%20payla%C5%9Fmak%20istiyorum." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-base px-7 py-4 rounded-2xl shadow-xl shadow-emerald-950/40 transition-all active:scale-95">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/>
+                </svg>
+                WhatsApp'tan Konum / Fotoğraf Gönder
+              </a>
+            </div>
+
+            <!-- Trust Badges -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 max-w-2xl mx-auto lg:mx-0">
+              <div class="flex items-center justify-center lg:justify-start gap-2.5 bg-slate-800/70 border border-slate-700/80 rounded-xl px-4 py-3">
+                <svg class="w-5 h-5 text-brand-hover shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+                <span class="text-sm font-semibold text-white">Yerinde Müdahale</span>
+              </div>
+              <div class="flex items-center justify-center lg:justify-start gap-2.5 bg-slate-800/70 border border-slate-700/80 rounded-xl px-4 py-3">
+                <svg class="w-5 h-5 text-brand-hover shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"/>
+                  <path d="m9 12 2 2 4-4"/>
+                </svg>
+                <span class="text-sm font-semibold text-white">Hassas Tolerans</span>
+              </div>
+              <div class="flex items-center justify-center lg:justify-start gap-2.5 bg-slate-800/70 border border-slate-700/80 rounded-xl px-4 py-3">
+                <svg class="w-5 h-5 text-brand-hover shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/>
+                  <polyline points="12 6 12 12 16 14"/>
+                </svg>
+                <span class="text-sm font-semibold text-white">7/24 Acil Destek</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Right Info Card (Industrial Technical Highlight) -->
+          <div class="lg:col-span-4">
+            <div class="bg-navy-800/90 border border-slate-700/80 rounded-3xl p-6 sm:p-8 shadow-2xl">
+              <div class="flex items-center justify-between border-b border-slate-700/80 pb-4 mb-5">
+                <span class="text-xs font-bold uppercase tracking-widest text-orange-400">Hızlı Saha Destek</span>
+                <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-400 bg-emerald-500/10 border border-emerald-500/30 px-2.5 py-1 rounded-full">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+                  Aktif
+                </span>
+              </div>
+
+              <div class="space-y-4">
+                <div class="flex items-start gap-3">
+                  <div class="w-9 h-9 rounded-lg bg-brand-orange/15 text-brand-hover flex items-center justify-center shrink-0 mt-0.5">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <h2 class="text-sm font-bold text-white">Söküm Maliyetine Son</h2>
+                    <p class="text-xs text-slate-400 mt-0.5">Ekipmanınız şantiyeden veya fabrikadan ayrılmadan yerinde onarım yapılır.</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3">
+                  <div class="w-9 h-9 rounded-lg bg-brand-orange/15 text-brand-hover flex items-center justify-center shrink-0 mt-0.5">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <h2 class="text-sm font-bold text-white">Otomatik İç Kaynak Dolgusu</h2>
+                    <p class="text-xs text-slate-400 mt-0.5">Homojen, çatlak yapmayan spiral dolgu kaynağı ve hassas borverk işlemesi.</p>
+                  </div>
+                </div>
+
+                <div class="pt-4 border-t border-slate-700/80">
+                  <p class="text-xs text-slate-400 mb-1">Doğrudan İletişim Hattı</p>
+                  <a href="tel:+905386507654" class="text-xl font-extrabold text-white hover:text-orange-400 transition-colors tracking-tight block">
+                    +90 538 650 76 54
+                  </a>
+                  <p class="text-xs text-slate-400 mt-1">hzbborverk@gmail.com</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hizmetlerimiz (Services Grid) -->
+    <section id="hizmetler" class="py-16 sm:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14">
+          <span class="inline-block text-xs font-bold uppercase tracking-widest text-brand-orange bg-orange-50 border border-orange-200 px-3.5 py-1.5 rounded-full mb-4">
+            Hizmetlerimiz
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 tracking-tight mb-4">
+            Profesyonel Seyyar Borverk ve Kaynak Hizmetleri
+          </h2>
+          <p class="text-slate-600 text-base sm:text-lg">
+            İş makineleri ve ağır sanayi tesislerinde aşınma ve deformasyon kaynaklı yatak problemlerini yerinde ve kalıcı olarak çözüyoruz.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+          <!-- Card 1 -->
+          <div class="group bg-slate-50 hover:bg-white border border-slate-200 hover:border-orange-300 rounded-2xl p-7 transition-all duration-200 shadow-sm hover:shadow-xl">
+            <div class="w-13 h-13 w-12 h-12 rounded-xl bg-navy-900 group-hover:bg-brand-orange text-white flex items-center justify-center mb-5 transition-colors">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="7"/>
+                <circle cx="12" cy="12" r="2.5"/>
+                <line x1="2" y1="12" x2="22" y2="12"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-navy-900 mb-2.5">Seyyar Borverk (Line Boring)</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Eksen kayıklığı oluşmuş, aşınmış veya ovalleşmiş delik yataklarını mobil borverk tezgahımızla yerinde ve hassas ölçülerle işliyoruz.
+            </p>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="group bg-slate-50 hover:bg-white border border-slate-200 hover:border-orange-300 rounded-2xl p-7 transition-all duration-200 shadow-sm hover:shadow-xl">
+            <div class="w-12 h-12 rounded-xl bg-navy-900 group-hover:bg-brand-orange text-white flex items-center justify-center mb-5 transition-colors">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-navy-900 mb-2.5">Otomatik İç Kaynak Dolgusu</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Borverk işlemi öncesinde aşınan yüzeylere otomatik spiral kaynak dolgusu uygulayarak homojen, pürüzsüz ve uzun ömürlü doku elde ediyoruz.
+            </p>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="group bg-slate-50 hover:bg-white border border-slate-200 hover:border-orange-300 rounded-2xl p-7 transition-all duration-200 shadow-sm hover:shadow-xl">
+            <div class="w-12 h-12 rounded-xl bg-navy-900 group-hover:bg-brand-orange text-white flex items-center justify-center mb-5 transition-colors">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2a10 10 0 1 0 10 10H12V2z"/>
+                <circle cx="12" cy="12" r="3"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-navy-900 mb-2.5">İş Makinesi Pim ve Burç Yuvası Yenileme</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Kepçe, loder, beko loder, dozer ve greyder gibi makinelerin boşluk yapmış pim ve burç yataklarını fabrika toleranslarına döndürüyoruz.
+            </p>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="group bg-slate-50 hover:bg-white border border-slate-200 hover:border-orange-300 rounded-2xl p-7 transition-all duration-200 shadow-sm hover:shadow-xl">
+            <div class="w-12 h-12 rounded-xl bg-navy-900 group-hover:bg-brand-orange text-white flex items-center justify-center mb-5 transition-colors">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 20h20"/>
+                <path d="M5 20V8l7-4 7 4v12"/>
+                <path d="M9 12h6"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-navy-900 mb-2.5">Ekskavatör Bom, Arm ve Kule Onarımı</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Ekskavatör ana bom, arm, kule mafsalı ve kova kulak yataklarının kaynak dolgu ve hat delik işleme revizyonlarını yerinde gerçekleştiriyoruz.
+            </p>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="group bg-slate-50 hover:bg-white border border-slate-200 hover:border-orange-300 rounded-2xl p-7 transition-all duration-200 shadow-sm hover:shadow-xl">
+            <div class="w-12 h-12 rounded-xl bg-navy-900 group-hover:bg-brand-orange text-white flex items-center justify-center mb-5 transition-colors">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="7" width="20" height="14" rx="2"/>
+                <path d="M16 7V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v3"/>
+                <line x1="12" y1="12" x2="12" y2="16"/>
+                <line x1="10" y1="14" x2="14" y2="14"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-navy-900 mb-2.5">Ağır Sanayi &amp; Fabrika Ekipman Revizyonu</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Fabrika presleri, konkasörler, kule vinçler ve ağır sanayi yatak bloklarının periyodik veya acil yerinde işleme bakımını yapıyoruz.
+            </p>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="group bg-slate-50 hover:bg-white border border-slate-200 hover:border-orange-300 rounded-2xl p-7 transition-all duration-200 shadow-sm hover:shadow-xl">
+            <div class="w-12 h-12 rounded-xl bg-navy-900 group-hover:bg-brand-orange text-white flex items-center justify-center mb-5 transition-colors">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"/>
+                <circle cx="12" cy="12" r="5"/>
+                <circle cx="12" cy="12" r="1.5"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-navy-900 mb-2.5">Kör ve Kademeli Delik İşleme</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Standart geçiş deliklerinin yanı sıra kör delik, kademeli yatak ve özel tolerans gerektiren endüstriyel delik büyütme işlemlerini sunuyoruz.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Nasıl Çalışıyoruz? (Process Steps) -->
+    <section id="surec" class="py-16 sm:py-24 bg-slate-100 border-y border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14">
+          <span class="inline-block text-xs font-bold uppercase tracking-widest text-brand-orange bg-orange-100/80 border border-orange-200 px-3.5 py-1.5 rounded-full mb-4">
+            Nasıl Çalışıyoruz?
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 tracking-tight mb-4">
+            4 Adımda Hızlı ve Güvenilir Onarım Süreci
+          </h2>
+          <p class="text-slate-600 text-base sm:text-lg">
+            Makinenizin duruş süresini en aza indiren sistemli saha operasyonumuz.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Step 1 -->
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm relative">
+            <div class="w-11 h-11 rounded-xl bg-brand-orange text-white font-black text-lg flex items-center justify-center mb-4 shadow-md shadow-orange-200">
+              01
+            </div>
+            <h3 class="text-lg font-bold text-navy-900 mb-2">İletişim &amp; Ön Değerlendirme</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Arızalı bölgenin fotoğrafını veya kısa bilgisini WhatsApp üzerinden paylaşın; hızlı teknik değerlendirme ve planlama yapalım.
+            </p>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm relative">
+            <div class="w-11 h-11 rounded-xl bg-navy-900 text-white font-black text-lg flex items-center justify-center mb-4 shadow-md shadow-slate-300">
+              02
+            </div>
+            <h3 class="text-lg font-bold text-navy-900 mb-2">Sahada Kurulum</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Mobil ekipmanlarımızla şantiye veya tesisinize gelerek seyyar borverk barını eksene hassas şekilde kuruyor ve sabitliyoruz.
+            </p>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm relative">
+            <div class="w-11 h-11 rounded-xl bg-brand-orange text-white font-black text-lg flex items-center justify-center mb-4 shadow-md shadow-orange-200">
+              03
+            </div>
+            <h3 class="text-lg font-bold text-navy-900 mb-2">Kaynak &amp; Hassas İşleme</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Aşınmış yuvaya otomatik iç kaynak dolgusu uygulanır ve ardından borverk kesici ucuyla orijinal ölçüsüne kadar pürüzsüz işlenir.
+            </p>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm relative">
+            <div class="w-11 h-11 rounded-xl bg-navy-900 text-white font-black text-lg flex items-center justify-center mb-4 shadow-md shadow-slate-300">
+              04
+            </div>
+            <h3 class="text-lg font-bold text-navy-900 mb-2">Ölçü Kontrolü &amp; Teslim</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              İşlenen yuva hassas ölçüm aletleriyle kontrol edilir, pim/burç alıştırması doğrulanarak makineniz çalışmaya hazır teslim edilir.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Uygulama Alanları & Hizmet Bölgeleri -->
+    <section id="uygulama-alanlari" class="py-16 sm:py-24 bg-navy-900 industrial-grid text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+          <!-- Left: Application Areas -->
+          <div class="lg:col-span-5">
+            <span class="inline-block text-xs font-bold uppercase tracking-widest text-orange-400 bg-slate-800 border border-slate-700 px-3.5 py-1.5 rounded-full mb-4">
+              Uygulama Alanları
+            </span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight mb-4">
+              Hangi Sektörlere Hizmet Veriyoruz?
+            </h2>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-6">
+              Şantiye makinelerinden fabrika üretim hatlarına kadar ağır yük altında çalışan tüm yatak ve mafsal sistemlerinde yerinde çözüm sunuyoruz.
+            </p>
+            <ul class="space-y-3 text-sm sm:text-base text-slate-200">
+              <li class="flex items-center gap-3">
+                <span class="w-2 h-2 rounded-full bg-brand-hover shrink-0"></span>
+                Hafriyat, İnşaat ve İş Makinesi Filoları
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="w-2 h-2 rounded-full bg-brand-hover shrink-0"></span>
+                Taş Ocağı, Konkasör ve Elek Tesisleri
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="w-2 h-2 rounded-full bg-brand-hover shrink-0"></span>
+                Tersane, Liman ve Vinç Sistemleri
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="w-2 h-2 rounded-full bg-brand-hover shrink-0"></span>
+                Ağır Sanayi Fabrikaları ve Pres Hatları
+              </li>
+            </ul>
+          </div>
+
+          <!-- Right: Service Areas Badges -->
+          <div class="lg:col-span-7">
+            <div class="bg-navy-800/90 border border-slate-700/80 rounded-3xl p-6 sm:p-8">
+              <div class="flex items-center gap-3 mb-5">
+                <div class="w-10 h-10 rounded-xl bg-brand-orange/20 text-brand-hover flex items-center justify-center">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="text-xl font-bold text-white">Hizmet Bölgelerimiz</h3>
+                  <p class="text-xs sm:text-sm text-slate-400">Sakarya ve Çevre İlleri • Şantiye ve Sanayi Bölgeleri</p>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap gap-2.5 mb-6">
+                <span class="px-4 py-2 rounded-xl bg-slate-900/90 border border-slate-700 text-sm font-semibold text-slate-100">Adapazarı</span>
+                <span class="px-4 py-2 rounded-xl bg-slate-900/90 border border-slate-700 text-sm font-semibold text-slate-100">Serdivan</span>
+                <span class="px-4 py-2 rounded-xl bg-slate-900/90 border border-slate-700 text-sm font-semibold text-slate-100">Erenler</span>
+                <span class="px-4 py-2 rounded-xl bg-slate-900/90 border border-slate-700 text-sm font-semibold text-slate-100">Arifiye</span>
+                <span class="px-4 py-2 rounded-xl bg-slate-900/90 border border-slate-700 text-sm font-semibold text-slate-100">Hendek</span>
+                <span class="px-4 py-2 rounded-xl bg-slate-900/90 border border-slate-700 text-sm font-semibold text-slate-100">Akyazı</span>
+                <span class="px-4 py-2 rounded-xl bg-slate-900/90 border border-slate-700 text-sm font-semibold text-slate-100">Karasu</span>
+                <span class="px-4 py-2 rounded-xl bg-slate-900/90 border border-slate-700 text-sm font-semibold text-slate-100">Sapanca</span>
+              </div>
+
+              <div class="flex flex-wrap gap-2.5 pt-5 border-t border-slate-700/80">
+                <span class="px-4 py-2 rounded-xl bg-brand-orange/20 border border-brand-orange/40 text-sm font-bold text-orange-300">Kocaeli</span>
+                <span class="px-4 py-2 rounded-xl bg-brand-orange/20 border border-brand-orange/40 text-sm font-bold text-orange-300">Düzce</span>
+                <span class="px-4 py-2 rounded-xl bg-brand-orange/20 border border-brand-orange/40 text-sm font-bold text-orange-300">Bolu</span>
+                <span class="px-4 py-2 rounded-xl bg-brand-orange/20 border border-brand-orange/40 text-sm font-bold text-orange-300">Bilecik</span>
+                <span class="px-4 py-2 rounded-xl bg-brand-orange/20 border border-brand-orange/40 text-sm font-bold text-orange-300">Bursa ve Çevresi</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- İletişim & Teklif Bölümü -->
+    <section id="iletisim" class="py-16 sm:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14">
+          <span class="inline-block text-xs font-bold uppercase tracking-widest text-brand-orange bg-orange-50 border border-orange-200 px-3.5 py-1.5 rounded-full mb-4">
+            İletişim &amp; Teklif
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 tracking-tight mb-4">
+            Hızlı Fiyat Teklifi ve Acil Saha Desteği
+          </h2>
+          <p class="text-slate-600 text-base sm:text-lg">
+            Doğrudan arayabilir veya aşağıdaki formu doldurarak talebinizi tek tıkla WhatsApp üzerinden iletebilirsiniz.
+          </p>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-8 items-start">
+          <!-- Direct Contact Cards -->
+          <div class="lg:col-span-5 space-y-4">
+            <a href="tel:+905386507654" class="flex items-center gap-4 p-5 rounded-2xl bg-slate-50 hover:bg-orange-50 border border-slate-200 hover:border-orange-300 transition-all group">
+              <div class="w-12 h-12 rounded-xl bg-brand-orange text-white flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+              </div>
+              <div>
+                <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Telefon</p>
+                <p class="text-lg font-extrabold text-navy-900 group-hover:text-brand-orange transition-colors">+90 538 650 76 54</p>
+              </div>
+            </a>
+
+            <a href="https://wa.me/905386507654" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 p-5 rounded-2xl bg-slate-50 hover:bg-emerald-50 border border-slate-200 hover:border-emerald-300 transition-all group">
+              <div class="w-12 h-12 rounded-xl bg-emerald-600 text-white flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/>
+                </svg>
+              </div>
+              <div>
+                <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider">WhatsApp Destek</p>
+                <p class="text-lg font-extrabold text-navy-900 group-hover:text-emerald-700 transition-colors">Fotoğraf &amp; Konum Gönder</p>
+              </div>
+            </a>
+
+            <a href="mailto:hzbborverk@gmail.com" class="flex items-center gap-4 p-5 rounded-2xl bg-slate-50 hover:bg-slate-100 border border-slate-200 transition-all group">
+              <div class="w-12 h-12 rounded-xl bg-navy-900 text-white flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="16" x="2" y="4" rx="2"/>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                </svg>
+              </div>
+              <div>
+                <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider">E-Posta</p>
+                <p class="text-base sm:text-lg font-bold text-navy-900 break-all">hzbborverk@gmail.com</p>
+              </div>
+            </a>
+
+            <div class="flex items-center gap-4 p-5 rounded-2xl bg-slate-50 border border-slate-200">
+              <div class="w-12 h-12 rounded-xl bg-slate-200 text-navy-900 flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                </svg>
+              </div>
+              <div>
+                <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Sosyal Medya</p>
+                <p class="text-lg font-bold text-navy-900">@hzbborverk</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- WhatsApp Pre-filled Quote Form -->
+          <div class="lg:col-span-7">
+            <form id="quote-form" class="bg-slate-50 border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-sm">
+              <h3 class="text-xl font-bold text-navy-900 mb-2">WhatsApp Teklif Formu</h3>
+              <p class="text-sm text-slate-600 mb-6">Bilgileri doldurduğunuzda mesajınız otomatik olarak hazırlanıp WhatsApp ekranında açılır.</p>
+
+              <div class="space-y-4">
+                <div>
+                  <label for="district" class="block text-sm font-semibold text-slate-800 mb-1.5">Bulunduğunuz İl / İlçe</label>
+                  <input type="text" id="district" required placeholder="Örn: Adapazarı, Hendek, Arifiye, Düzce, Kocaeli..." class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-orange focus:border-brand-orange transition-all">
+                </div>
+
+                <div>
+                  <label for="district" class="block text-sm font-semibold text-slate-800 mb-1.5">Bulunduğunuz İlçe / Bölge</label>
+                  <input type="text" id="district" required placeholder="Örn: Tuzla, Pendik, Kartal, Gebze..." class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-orange focus:border-brand-orange transition-all">
+                </div>
+
+                <div>
+                  <label for="description" class="block text-sm font-semibold text-slate-800 mb-1.5">Yapılacak İşlem Açıklaması</label>
+                  <textarea id="description" rows="4" required placeholder="Aşınma durumu, yaklaşık çap veya aciliyet bilgisini yazabilirsiniz." class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-orange focus:border-brand-orange transition-all resize-none"></textarea>
+                </div>
+
+                <div id="form-feedback" class="hidden rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm font-medium px-4 py-3">
+                  WhatsApp teklif mesajınız hazırlandı ve yeni sekmede açılıyor.
+                </div>
+
+                <button type="submit" class="w-full inline-flex items-center justify-center gap-2.5 bg-brand-orange hover:bg-brand-hover text-white font-bold text-base px-6 py-4 rounded-xl shadow-lg shadow-orange-200 transition-all active:scale-[0.99]">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/>
+                  </svg>
+                  WhatsApp ile Teklif İste
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-navy-950 text-slate-400 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+        <div>
+          <p class="text-white font-extrabold text-lg">HZB Seyyar Borverk &amp; Kaynak Hizmetleri</p>
+          <p class="text-sm text-slate-400 mt-1">@hzbborverk • +90 538 650 76 54 • hzbborverk@gmail.com</p>
+        </div>
+        <div class="text-sm text-slate-500">
+          © 2026 HZB Seyyar Borverk &amp; Kaynak Hizmetleri. Tüm hakları saklıdır.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Quick-Action Button -->
+  <a href="https://wa.me/905386507654?text=Merhaba%2C%20HZB%20Seyyar%20Borverk%20hizmetleriniz%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp ile hızlı iletişim" class="wa-pulse fixed bottom-5 right-5 z-50 w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white flex items-center justify-center shadow-2xl transition-colors">
+    <svg class="w-7 h-7 sm:w-8 sm:h-8" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <!-- Interactive Scripts -->
+  <script>
+    // Mobile Menu Toggle Logic
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuIconOpen = document.getElementById('menu-icon-open');
+    const menuIconClose = document.getElementById('menu-icon-close');
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+
+    function toggleMobileMenu() {
+      const isExpanded = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+      mobileMenuBtn.setAttribute('aria-expanded', String(!isExpanded));
+      mobileMenu.classList.toggle('hidden');
+      menuIconOpen.classList.toggle('hidden');
+      menuIconClose.classList.toggle('hidden');
+    }
+
+    mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+
+    mobileLinks.forEach((link) => {
+      link.addEventListener('click', () => {
+        if (!mobileMenu.classList.contains('hidden')) {
+          toggleMobileMenu();
+        }
+      });
+    });
+
+    // WhatsApp Quote Form Submission
+    const quoteForm = document.getElementById('quote-form');
+    const formFeedback = document.getElementById('form-feedback');
+
+    quoteForm.addEventListener('submit', (event) => {
+      event.preventDefault();
+      try {
+        const machineType = document.getElementById('machineType').value.trim();
+        const district = document.getElementById('district').value.trim();
+        const description = document.getElementById('description').value.trim();
+
+        const messageLines = [
+          'Merhaba HZB Seyyar Borverk & Kaynak Hizmetleri,',
+          '',
+          `Makine / Parça Tipi: ${machineType}`,
+          `İlçe / Bölge: ${district}`,
+          `Açıklama: ${description}`
+        ];
+
+        const encodedMessage = encodeURIComponent(messageLines.join('\n'));
+        const whatsappUrl = `https://wa.me/905386507654?text=${encodedMessage}`;
+
+        formFeedback.classList.remove('hidden');
+        window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+      } catch (err) {
+        console.error('WhatsApp yönlendirme hatası:', err);
+      }
+    });
+  </script>
+</body>
+</html>
